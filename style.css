@@ -1,1 +1,153 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
 
+body {
+    margin: 0;
+    background-color: #fff5f8;
+    color: #333;
+}
+
+header {
+    background: #c2185b;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav {
+    background: #ad1457;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cart {
+    color: white;
+    margin-left: 20px;
+}
+
+.hero {
+    padding: 70px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #f8bbd0, #fce4ec);
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #c2185b;
+    margin-bottom: 30px;
+}
+
+.products {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-card button {
+    background: #c2185b;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.about {
+    background: #fde4ec;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+form button {
+    width: 100%;
+    background: #c2185b;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+footer {
+    background: #ad1457;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.back-home {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.back-home a {
+    display: inline-block;
+    text-decoration: none;
+    background: #c2185b;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.back-home a:hover {
+    background: #ad1457;
+}
+
+.search {
+    width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}

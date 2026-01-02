@@ -1,1 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty | Cosmetics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header>
+    <h1>Glow Beauty</h1>
+    <p>Luxury Cosmetics for Modern Beauty</p>
+</header>
+
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <span class="cart">🛒 <span id="count">0</span></span>
+
+</nav>
+
+<input type="text" placeholder="Search products..." class="search">
+
+<section id="home" class="hero">
+    <h2>Reveal Your Natural Glow</h2>
+    <p>Premium makeup & skincare products</p>
+</section>
+
+<section id="products">
+    <h2 class="section-title">Featured Products</h2>
+
+    <div class="products">
+        <div class="product-card">
+            <img src="images/lipstick.jpg" alt="Lipstick">
+            <h3>Luxury Lipstick</h3>
+            <p>$25</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/foundation.jpg" alt="Foundation">
+            <h3>Glow Foundation</h3>
+            <p>$40</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/serum.jpg" alt="Serum">
+            <h3>Face Serum</h3>
+            <p>$30</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Glow Beauty</h2>
+    <p>
+        Glow Beauty is a premium cosmetic brand offering cruelty-free
+        and dermatologically tested products designed for elegance,
+        confidence, and everyday beauty.
+    </p>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Glow Beauty | Designed by Arooba-abid Aneeba-Abdul rahim  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
